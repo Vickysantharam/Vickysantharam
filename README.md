@@ -101,7 +101,3 @@ A dynamic real-time auction platform enabling live vehicle bidding, built with D
 [![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:santhanamvasimalai@gmail.com)
 
 ---
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Vickysantharam&style=flat-square&color=blue" alt="Profile Views" />
-</p>
