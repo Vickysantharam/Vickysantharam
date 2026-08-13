@@ -1,6 +1,6 @@
-<h1 align="center">Hi there! 👋 I'm Santhanam V</h1>
+<h1 align="center">Hi there! I'm Santhanam V</h1>
 
-<h3 align="center">💻 Full Stack Developer | Python & Django | React.js</h3>
+<h3 align="center">Full Stack Developer | Python & Django | React.js</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=440&lines=B.Sc+Computer+Science+Graduate;Python+%7C+Django+%7C+React.js+Developer;Building+Full+Stack+Web+Apps" alt="Typing SVG" />
